@@ -1,0 +1,67 @@
+month,operator,subscribers_mn,circles_reported,expected_circles,coverage_pct,data_status,records
+2025-01,Airtel,386.96027300000003,22,22,100.0,Meets coverage threshold,22
+2025-01,BSNL,91.577656,22,22,100.0,Meets coverage threshold,22
+2025-01,Jio,448.09403199999997,22,22,100.0,Meets coverage threshold,22
+2025-01,MTNL,1.002313,2,2,100.0,Meets coverage threshold,2
+2025-01,Reliance Com.,0.000599,22,22,100.0,Meets coverage threshold,22
+2025-01,Vi,205.92101,22,22,100.0,Meets coverage threshold,22
+2025-02,Airtel,388.559279,22,22,100.0,Meets coverage threshold,22
+2025-02,BSNL,91.011427,22,22,100.0,Meets coverage threshold,22
+2025-02,Jio,467.589105,22,22,100.0,Meets coverage threshold,22
+2025-02,MTNL,1.000279,2,2,100.0,Meets coverage threshold,2
+2025-02,Reliance Com.,0.000586,22,22,100.0,Meets coverage threshold,22
+2025-02,Vi,205.90011,22,22,100.0,Meets coverage threshold,22
+2025-03,Airtel,389.804037,22,22,100.0,Meets coverage threshold,22
+2025-03,BSNL,91.060664,20,22,90.9,Meets coverage threshold,20
+2025-03,Jio,469.763852,22,22,100.0,Meets coverage threshold,22
+2025-03,MTNL,0.9982289999999999,2,2,100.0,Meets coverage threshold,2
+2025-03,Reliance Com.,0.000566,22,22,100.0,Meets coverage threshold,22
+2025-03,Vi,205.358733,22,22,100.0,Meets coverage threshold,22
+2025-04,Airtel,389.974695,22,22,100.0,Meets coverage threshold,22
+2025-04,BSNL,90.905664,20,22,90.9,Meets coverage threshold,20
+2025-04,Jio,472.40869000000004,22,22,100.0,Meets coverage threshold,22
+2025-04,MTNL,0.930561,2,2,100.0,Meets coverage threshold,2
+2025-04,Reliance Com.,0.000569,21,22,95.5,Meets coverage threshold,21
+2025-04,Vi,204.71111299999998,22,22,100.0,Meets coverage threshold,22
+2025-05,Airtel,390.250316,22,22,100.0,Meets coverage threshold,22
+2025-05,BSNL,90.77001,20,22,90.9,Meets coverage threshold,20
+2025-05,Jio,475.10875599999997,22,22,100.0,Meets coverage threshold,22
+2025-05,MTNL,0.45974899999999996,2,2,100.0,Meets coverage threshold,2
+2025-05,Reliance Com.,0.000539,21,22,95.5,Meets coverage threshold,21
+2025-05,Vi,204.43701,22,22,100.0,Meets coverage threshold,22
+2025-06,Airtel,391.013798,22,22,100.0,Meets coverage threshold,22
+2025-06,BSNL,90.464244,20,22,90.9,Meets coverage threshold,20
+2025-06,Jio,477.02153599999997,22,22,100.0,Meets coverage threshold,22
+2025-06,MTNL,0.30709200000000003,2,2,100.0,Meets coverage threshold,2
+2025-06,Reliance Com.,0.000529,21,22,95.5,Meets coverage threshold,21
+2025-06,Vi,204.219194,22,22,100.0,Meets coverage threshold,22
+2025-07,Airtel,391.478235,22,22,100.0,Meets coverage threshold,22
+2025-07,BSNL,90.36353700000001,20,22,90.9,Meets coverage threshold,20
+2025-07,Jio,477.50449000000003,22,22,100.0,Meets coverage threshold,22
+2025-07,MTNL,0.30462,2,2,100.0,Meets coverage threshold,2
+2025-07,Reliance Com.,0.000533,21,22,95.5,Meets coverage threshold,21
+2025-07,Vi,203.859995,22,22,100.0,Meets coverage threshold,22
+2025-08,Airtel,391.974322,22,22,100.0,Meets coverage threshold,22
+2025-08,BSNL,91.74877,20,22,90.9,Meets coverage threshold,20
+2025-08,Jio,479.453653,22,22,100.0,Meets coverage threshold,22
+2025-08,MTNL,0.302569,2,2,100.0,Meets coverage threshold,2
+2025-08,Reliance Com.,0.000526,21,22,95.5,Meets coverage threshold,21
+2025-08,Vi,203.55101100000002,22,22,100.0,Meets coverage threshold,22
+2025-11,Airtel,394.880318,22,22,100.0,Meets coverage threshold,22
+2025-11,BSNL,92.96351299999999,22,22,100.0,Meets coverage threshold,22
+2025-11,Jio,485.089648,22,22,100.0,Meets coverage threshold,22
+2025-11,MTNL,0.235882,2,2,100.0,Meets coverage threshold,2
+2025-11,Reliance Com.,0.000523,22,22,100.0,Meets coverage threshold,22
+2025-11,Vi,199.712037,22,22,100.0,Meets coverage threshold,22
+2025-12,Airtel,463.385156,22,22,100.0,Meets coverage threshold,22
+2025-12,BSNL,92.756716,22,22,100.0,Meets coverage threshold,22
+2025-12,Jio,489.050236,22,22,100.0,Meets coverage threshold,22
+2025-12,MTNL,0.233295,2,2,100.0,Meets coverage threshold,2
+2025-12,Reliance Com.,0.000295,22,22,100.0,Meets coverage threshold,22
+2025-12,Vi,198.771306,22,22,100.0,Meets coverage threshold,22
+2026-01,Airtel,467.79105,22,22,100.0,Meets coverage threshold,22
+2026-01,BSNL,93.028202,20,22,90.9,Meets coverage threshold,20
+2026-01,Jio,491.487786,22,22,100.0,Meets coverage threshold,22
+2026-01,MTNL,0.22673300000000002,2,2,100.0,Meets coverage threshold,2
+2026-01,Reliance Com.,0.000259,21,22,95.5,Meets coverage threshold,21
+2026-01,Vi,198.359969,22,22,100.0,Meets coverage threshold,22

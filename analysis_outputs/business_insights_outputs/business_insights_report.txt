@@ -1,0 +1,47 @@
+INDIAN TELECOM MARKET INTELLIGENCE
+BUSINESS INSIGHTS
+=======================================================
+
+Analysis period: January 2025 to January 2026
+Subscriber units: Millions
+
+1. OPERATOR COMPETITIVE POSITIONING
+---------------------------------------------
+Airtel: subscribers increased by 80.831 million (20.89%); January 2026 reported share: 37.40%
+Jio: subscribers increased by 43.394 million (9.68%); January 2026 reported share: 39.29%
+BSNL: subscribers increased by 1.451 million (1.58%); January 2026 reported share: 7.44%
+Reliance Com.: subscribers remained unchanged by 0.000 million (-56.76%); January 2026 reported share: 0.00%
+MTNL: subscribers declined by 0.776 million (-77.38%); January 2026 reported share: 0.02%
+Vi: subscribers declined by 7.561 million (-3.67%); January 2026 reported share: 15.86%
+
+2. CIRCLE-LEVEL GROWTH
+---------------------------------------------
+Highest reported increase: Delhi (37.106 million; 97.84%).
+Circles with reported growth: 22.
+Circles with reported decline: 0.
+
+3. REGIONAL OPERATOR LEADERSHIP
+---------------------------------------------
+Airtel leads in 11 circles.
+Jio leads in 10 circles.
+Vi leads in 1 circles.
+
+4. STRONGEST REPORTED CIRCLE BY OPERATOR
+---------------------------------------------
+Airtel: Karnataka (53.04% reported share).
+BSNL: Kerala (21.21% reported share).
+Jio: Madhya Pradesh (57.74% reported share).
+MTNL: Mumbai (0.23% reported share).
+Reliance Com.: Andhra Pradesh (0.00% reported share).
+Vi: Kerala (30.11% reported share).
+
+5. BUSINESS RECOMMENDATIONS
+---------------------------------------------
+• Operators can use circle-level subscriber trends to identify regions for deeper market and customer analysis.
+• Operators with reported subscriber declines can review customer retention, service quality and competitive positioning.
+• Operators with strong circle-level positions can study the factors supporting their regional performance.
+• Growing circles may warrant further assessment of network capacity, customer experience and acquisition opportunities.
+
+DATA NOTE
+---------------------------------------------
+All findings are based on the source dataset and the existing cleaned analysis outputs. Unusual reported values have been retained as provided. Results should be interpreted with the known source coverage and extraction limitations in mind.

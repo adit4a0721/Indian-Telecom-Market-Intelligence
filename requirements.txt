@@ -1,0 +1,15 @@
+Core data analysis
+
+pandas numpy
+
+Parquet dataset support
+
+pyarrow
+
+Data visualisation
+
+matplotlib seaborn
+
+Excel file support (if reading or exporting .xlsx files)
+
+openpyxl

@@ -1,0 +1,243 @@
+month,lsa_clean,leading_operator,leading_subscribers_mn,operators_with_data
+2025-01,Andhra Pradesh,Airtel,33.735,5
+2025-01,Assam,Airtel,11.984,5
+2025-01,Bihar,Jio,41.054,5
+2025-01,Delhi,Airtel,18.562,6
+2025-01,Gujarat,Jio,29.884,5
+2025-01,Haryana,Jio,8.314,5
+2025-01,Himachal Pradesh,Airtel,3.565,5
+2025-01,Jammu & Kashmir,Airtel,6.11,5
+2025-01,Karnataka,Airtel,32.216,5
+2025-01,Kerala,Vi,12.992,5
+2025-01,Kolkata,Jio,10.668,5
+2025-01,Madhya Pradesh,Jio,44.53,5
+2025-01,Maharashtra,Jio,42.273,5
+2025-01,Mumbai,Jio,12.944,6
+2025-01,North East,Airtel,6.273,5
+2025-01,Odisha,Jio,15.707,5
+2025-01,Punjab,Airtel,12.423,5
+2025-01,Rajasthan,Jio,26.245,5
+2025-01,Tamil Nadu,Airtel,29.966,5
+2025-01,Uttar Pradesh (East),Jio,41.14,5
+2025-01,Uttar Pradesh (West),Jio,24.143,5
+2025-01,West Bengal,Jio,24.13,5
+2025-02,Andhra Pradesh,Airtel,33.861,5
+2025-02,Assam,Airtel,12.056,5
+2025-02,Bihar,Jio,41.361,5
+2025-02,Delhi,Jio,19.701,6
+2025-02,Gujarat,Jio,29.968,5
+2025-02,Haryana,Jio,8.315,5
+2025-02,Himachal Pradesh,Airtel,3.57,5
+2025-02,Jammu & Kashmir,Airtel,6.133,5
+2025-02,Karnataka,Airtel,32.28,5
+2025-02,Kerala,Vi,12.982,5
+2025-02,Kolkata,Jio,10.686,5
+2025-02,Madhya Pradesh,Jio,44.977,5
+2025-02,Maharashtra,Jio,42.37,5
+2025-02,Mumbai,Jio,13.045,6
+2025-02,North East,Airtel,6.298,5
+2025-02,Odisha,Jio,15.821,5
+2025-02,Punjab,Airtel,12.5,5
+2025-02,Rajasthan,Jio,26.301,5
+2025-02,Tamil Nadu,Airtel,30.068,5
+2025-02,Uttar Pradesh (East),Jio,41.379,5
+2025-02,Uttar Pradesh (West),Jio,24.261,5
+2025-02,West Bengal,Jio,24.228,5
+2025-03,Andhra Pradesh,Airtel,33.923,5
+2025-03,Assam,Airtel,12.241,5
+2025-03,Bihar,Jio,41.731,5
+2025-03,Delhi,Jio,19.803,5
+2025-03,Gujarat,Jio,30.117,5
+2025-03,Haryana,Jio,8.303,5
+2025-03,Himachal Pradesh,Airtel,3.576,5
+2025-03,Jammu & Kashmir,Airtel,6.179,5
+2025-03,Karnataka,Airtel,32.306,5
+2025-03,Kerala,Vi,12.921,5
+2025-03,Kolkata,Jio,10.71,5
+2025-03,Madhya Pradesh,Jio,45.195,5
+2025-03,Maharashtra,Jio,42.566,5
+2025-03,Mumbai,Jio,13.172,5
+2025-03,North East,Airtel,6.42,5
+2025-03,Odisha,Jio,15.957,5
+2025-03,Punjab,Airtel,12.564,5
+2025-03,Rajasthan,Jio,26.379,5
+2025-03,Tamil Nadu,Airtel,30.155,5
+2025-03,Uttar Pradesh (East),Jio,41.698,5
+2025-03,Uttar Pradesh (West),Jio,24.399,5
+2025-03,West Bengal,Jio,24.395,5
+2025-04,Andhra Pradesh,Airtel,33.966,5
+2025-04,Assam,Airtel,12.314,4
+2025-04,Bihar,Jio,42.106,5
+2025-04,Delhi,Jio,19.892,5
+2025-04,Gujarat,Jio,30.454,5
+2025-04,Haryana,Jio,8.334,5
+2025-04,Himachal Pradesh,Airtel,3.575,5
+2025-04,Jammu & Kashmir,Airtel,6.259,5
+2025-04,Karnataka,Airtel,32.338,5
+2025-04,Kerala,Vi,12.886,5
+2025-04,Kolkata,Jio,10.768,5
+2025-04,Madhya Pradesh,Jio,45.567,5
+2025-04,Maharashtra,Jio,42.699,5
+2025-04,Mumbai,Jio,12.944,5
+2025-04,North East,Airtel,6.442,5
+2025-04,Odisha,Jio,16.11,5
+2025-04,Punjab,Airtel,12.537,5
+2025-04,Rajasthan,Jio,26.523,5
+2025-04,Tamil Nadu,Airtel,30.288,5
+2025-04,Uttar Pradesh (East),Jio,42.011,5
+2025-04,Uttar Pradesh (West),Jio,24.577,5
+2025-04,West Bengal,Jio,24.574,5
+2025-05,Andhra Pradesh,Airtel,34.048,5
+2025-05,Assam,Airtel,12.293,4
+2025-05,Bihar,Jio,42.434,5
+2025-05,Delhi,Jio,19.956,5
+2025-05,Gujarat,Jio,30.772,5
+2025-05,Haryana,Jio,8.354,5
+2025-05,Himachal Pradesh,Airtel,3.573,5
+2025-05,Jammu & Kashmir,Airtel,6.226,5
+2025-05,Karnataka,Airtel,32.354,5
+2025-05,Kerala,Vi,12.859,5
+2025-05,Kolkata,Jio,10.802,5
+2025-05,Madhya Pradesh,Jio,45.987,5
+2025-05,Maharashtra,Jio,42.862,5
+2025-05,Mumbai,Jio,12.962,5
+2025-05,North East,Airtel,6.454,5
+2025-05,Odisha,Jio,16.264,5
+2025-05,Punjab,Airtel,12.535,5
+2025-05,Rajasthan,Jio,26.618,5
+2025-05,Tamil Nadu,Airtel,30.397,5
+2025-05,Uttar Pradesh (East),Jio,42.385,5
+2025-05,Uttar Pradesh (West),Jio,24.754,5
+2025-05,West Bengal,Jio,24.752,5
+2025-06,Andhra Pradesh,Airtel,34.242,5
+2025-06,Assam,Airtel,12.307,4
+2025-06,Bihar,Jio,42.683,5
+2025-06,Delhi,Jio,19.893,5
+2025-06,Gujarat,Jio,31.099,5
+2025-06,Haryana,Jio,8.353,5
+2025-06,Himachal Pradesh,Airtel,3.599,5
+2025-06,Jammu & Kashmir,Airtel,6.315,5
+2025-06,Karnataka,Airtel,32.45,5
+2025-06,Kerala,Vi,12.846,5
+2025-06,Kolkata,Jio,10.795,5
+2025-06,Madhya Pradesh,Jio,46.413,5
+2025-06,Maharashtra,Jio,42.922,5
+2025-06,Mumbai,Jio,12.939,5
+2025-06,North East,Airtel,6.457,5
+2025-06,Odisha,Jio,16.361,5
+2025-06,Punjab,Airtel,12.553,5
+2025-06,Rajasthan,Jio,26.816,5
+2025-06,Tamil Nadu,Airtel,30.506,5
+2025-06,Uttar Pradesh (East),Jio,42.621,5
+2025-06,Uttar Pradesh (West),Jio,24.89,5
+2025-06,West Bengal,Jio,24.886,5
+2025-07,Andhra Pradesh,Airtel,34.322,5
+2025-07,Assam,Airtel,12.351,4
+2025-07,Bihar,Jio,42.46,5
+2025-07,Delhi,Jio,20.027,5
+2025-07,Gujarat,Jio,31.43,5
+2025-07,Haryana,Jio,8.313,5
+2025-07,Himachal Pradesh,Airtel,3.608,5
+2025-07,Jammu & Kashmir,Airtel,6.373,5
+2025-07,Karnataka,Airtel,32.467,5
+2025-07,Kerala,Vi,12.828,5
+2025-07,Kolkata,Jio,10.873,5
+2025-07,Madhya Pradesh,Jio,46.554,5
+2025-07,Maharashtra,Jio,42.755,5
+2025-07,Mumbai,Jio,13.034,5
+2025-07,North East,Airtel,6.459,5
+2025-07,Odisha,Jio,16.421,5
+2025-07,Punjab,Airtel,12.531,5
+2025-07,Rajasthan,Jio,26.734,5
+2025-07,Tamil Nadu,Airtel,30.672,5
+2025-07,Uttar Pradesh (East),Jio,42.684,5
+2025-07,Uttar Pradesh (West),Jio,24.897,5
+2025-07,West Bengal,Jio,25.034,5
+2025-08,Andhra Pradesh,Airtel,34.324,5
+2025-08,Assam,Airtel,12.396,4
+2025-08,Bihar,Jio,42.759,5
+2025-08,Delhi,Jio,20.188,5
+2025-08,Gujarat,Jio,31.597,5
+2025-08,Haryana,Jio,8.337,5
+2025-08,Himachal Pradesh,Airtel,3.638,5
+2025-08,Jammu & Kashmir,Airtel,6.366,5
+2025-08,Karnataka,Airtel,32.518,5
+2025-08,Kerala,Vi,12.801,5
+2025-08,Kolkata,Jio,10.857,5
+2025-08,Madhya Pradesh,Jio,46.905,5
+2025-08,Maharashtra,Jio,42.75,5
+2025-08,Mumbai,Jio,13.181,5
+2025-08,North East,Airtel,6.457,5
+2025-08,Odisha,Jio,16.569,5
+2025-08,Punjab,Airtel,12.542,5
+2025-08,Rajasthan,Jio,26.84,5
+2025-08,Tamil Nadu,Airtel,30.792,5
+2025-08,Uttar Pradesh (East),Jio,42.928,5
+2025-08,Uttar Pradesh (West),Jio,24.935,5
+2025-08,West Bengal,Jio,25.086,5
+2025-11,Andhra Pradesh,Airtel,34.476,5
+2025-11,Assam,Airtel,12.474,5
+2025-11,Bihar,Jio,43.721,5
+2025-11,Delhi,Jio,20.362,6
+2025-11,Gujarat,Jio,31.939,5
+2025-11,Haryana,Jio,8.15,5
+2025-11,Himachal Pradesh,Airtel,3.608,5
+2025-11,Jammu & Kashmir,Airtel,6.347,5
+2025-11,Karnataka,Airtel,32.618,5
+2025-11,Kerala,Vi,12.745,5
+2025-11,Kolkata,Jio,10.887,5
+2025-11,Madhya Pradesh,Jio,47.842,5
+2025-11,Maharashtra,Jio,43.258,5
+2025-11,Mumbai,Jio,13.31,6
+2025-11,North East,Airtel,6.477,5
+2025-11,Odisha,Jio,17.093,5
+2025-11,Punjab,Airtel,12.691,5
+2025-11,Rajasthan,Jio,27.079,5
+2025-11,Tamil Nadu,Airtel,31.137,5
+2025-11,Uttar Pradesh (East),Jio,43.663,5
+2025-11,Uttar Pradesh (West),Jio,25.293,5
+2025-11,West Bengal,Jio,25.475,5
+2025-12,Andhra Pradesh,Airtel,37.694,5
+2025-12,Assam,Airtel,13.962,5
+2025-12,Bihar,Airtel,47.41,5
+2025-12,Delhi,Airtel,37.728,6
+2025-12,Gujarat,Jio,32.146,5
+2025-12,Haryana,Jio,8.172,5
+2025-12,Himachal Pradesh,Airtel,3.62,5
+2025-12,Jammu & Kashmir,Airtel,6.547,5
+2025-12,Karnataka,Airtel,43.078,5
+2025-12,Kerala,Vi,12.738,5
+2025-12,Kolkata,Jio,10.908,5
+2025-12,Madhya Pradesh,Jio,48.378,5
+2025-12,Maharashtra,Jio,43.753,5
+2025-12,Mumbai,Airtel,15.516,6
+2025-12,North East,Airtel,6.615,5
+2025-12,Odisha,Jio,17.254,5
+2025-12,Punjab,Airtel,13.862,5
+2025-12,Rajasthan,Jio,27.22,5
+2025-12,Tamil Nadu,Airtel,32.538,5
+2025-12,Uttar Pradesh (East),Jio,44.137,5
+2025-12,Uttar Pradesh (West),Jio,25.292,5
+2025-12,West Bengal,Jio,25.591,5
+2026-01,Andhra Pradesh,Airtel,38.0,5
+2026-01,Assam,Airtel,14.079,4
+2026-01,Bihar,Airtel,48.206,5
+2026-01,Delhi,Airtel,37.957,5
+2026-01,Gujarat,Jio,32.288,5
+2026-01,Haryana,Jio,8.187,5
+2026-01,Himachal Pradesh,Airtel,3.632,5
+2026-01,Jammu & Kashmir,Airtel,6.59,5
+2026-01,Karnataka,Airtel,43.33,5
+2026-01,Kerala,Vi,12.743,5
+2026-01,Kolkata,Jio,10.887,5
+2026-01,Madhya Pradesh,Jio,49.001,5
+2026-01,Maharashtra,Jio,44.114,5
+2026-01,Mumbai,Airtel,15.56,5
+2026-01,North East,Airtel,6.624,5
+2026-01,Odisha,Jio,17.411,5
+2026-01,Punjab,Airtel,13.942,5
+2026-01,Rajasthan,Jio,27.337,5
+2026-01,Tamil Nadu,Airtel,32.744,5
+2026-01,Uttar Pradesh (East),Jio,44.213,5
+2026-01,Uttar Pradesh (West),Jio,25.383,5
+2026-01,West Bengal,Jio,25.687,5

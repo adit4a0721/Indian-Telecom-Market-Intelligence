@@ -1,0 +1,1213 @@
+month,lsa_clean,operator,subscribers_mn
+2025-01,Andhra Pradesh,Airtel,33.735002
+2025-01,Andhra Pradesh,BSNL,6.870976
+2025-01,Andhra Pradesh,Jio,31.814143
+2025-01,Andhra Pradesh,Reliance Com.,0.0
+2025-01,Andhra Pradesh,Vi,9.878936
+2025-01,Assam,Airtel,11.984141
+2025-01,Assam,BSNL,2.974004
+2025-01,Assam,Jio,9.716277
+2025-01,Assam,Reliance Com.,0.0
+2025-01,Assam,Vi,1.419772
+2025-01,Bihar,Airtel,40.672414
+2025-01,Bihar,BSNL,5.972157
+2025-01,Bihar,Jio,41.054184
+2025-01,Bihar,Reliance Com.,0.0
+2025-01,Bihar,Vi,7.532447
+2025-01,Delhi,Airtel,18.561878
+2025-01,Delhi,BSNL,0.0
+2025-01,Delhi,Jio,1.969756
+2025-01,Delhi,MTNL,0.789583
+2025-01,Delhi,Reliance Com.,2e-06
+2025-01,Delhi,Vi,16.60502
+2025-01,Gujarat,Airtel,12.308365
+2025-01,Gujarat,BSNL,3.310773
+2025-01,Gujarat,Jio,29.884152
+2025-01,Gujarat,Reliance Com.,1.6e-05
+2025-01,Gujarat,Vi,19.682084
+2025-01,Haryana,Airtel,7.134781
+2025-01,Haryana,BSNL,4.188584
+2025-01,Haryana,Jio,8.313864
+2025-01,Haryana,Reliance Com.,0.0
+2025-01,Haryana,Vi,6.369739
+2025-01,Himachal Pradesh,Airtel,3.565291
+2025-01,Himachal Pradesh,BSNL,1.668549
+2025-01,Himachal Pradesh,Jio,3.216554
+2025-01,Himachal Pradesh,Reliance Com.,0.0
+2025-01,Himachal Pradesh,Vi,0.374422
+2025-01,Jammu & Kashmir,Airtel,6.11017
+2025-01,Jammu & Kashmir,BSNL,0.869359
+2025-01,Jammu & Kashmir,Jio,4.879387
+2025-01,Jammu & Kashmir,Reliance Com.,0.0
+2025-01,Jammu & Kashmir,Vi,0.25839
+2025-01,Karnataka,Airtel,32.216163
+2025-01,Karnataka,BSNL,4.56433
+2025-01,Karnataka,Jio,24.561452
+2025-01,Karnataka,Reliance Com.,0.000427
+2025-01,Karnataka,Vi,6.572969
+2025-01,Kerala,Airtel,8.891514
+2025-01,Kerala,BSNL,8.743507
+2025-01,Kerala,Jio,10.710707
+2025-01,Kerala,Reliance Com.,0.0
+2025-01,Kerala,Vi,12.991598
+2025-01,Kolkata,Airtel,5.450894
+2025-01,Kolkata,BSNL,1.460493
+2025-01,Kolkata,Jio,10.667894
+2025-01,Kolkata,Reliance Com.,0.0
+2025-01,Kolkata,Vi,4.90527
+2025-01,Madhya Pradesh,Airtel,16.52152
+2025-01,Madhya Pradesh,BSNL,5.146819
+2025-01,Madhya Pradesh,Jio,44.530127
+2025-01,Madhya Pradesh,Reliance Com.,0.0
+2025-01,Madhya Pradesh,Vi,13.784241
+2025-01,Maharashtra,Airtel,22.510042
+2025-01,Maharashtra,BSNL,5.42893
+2025-01,Maharashtra,Jio,42.273388
+2025-01,Maharashtra,Reliance Com.,0.0
+2025-01,Maharashtra,Vi,20.513105
+2025-01,Mumbai,Airtel,10.099114
+2025-01,Mumbai,BSNL,0.0
+2025-01,Mumbai,Jio,12.943616
+2025-01,Mumbai,MTNL,0.21273
+2025-01,Mumbai,Reliance Com.,5.8e-05
+2025-01,Mumbai,Vi,10.682247
+2025-01,North East,Airtel,6.273468
+2025-01,North East,BSNL,1.286014
+2025-01,North East,Jio,4.254085
+2025-01,North East,Reliance Com.,0.0
+2025-01,North East,Vi,0.649714
+2025-01,Odisha,Airtel,11.749063
+2025-01,Odisha,BSNL,5.577316
+2025-01,Odisha,Jio,15.706581
+2025-01,Odisha,Reliance Com.,0.0
+2025-01,Odisha,Vi,1.384864
+2025-01,Punjab,Airtel,12.422911
+2025-01,Punjab,BSNL,4.092355
+2025-01,Punjab,Jio,11.299809
+2025-01,Punjab,Reliance Com.,6e-06
+2025-01,Punjab,Vi,6.077318
+2025-01,Rajasthan,Airtel,23.23566
+2025-01,Rajasthan,BSNL,5.614566
+2025-01,Rajasthan,Jio,26.245012
+2025-01,Rajasthan,Reliance Com.,8.1e-05
+2025-01,Rajasthan,Vi,9.219961
+2025-01,Tamil Nadu,Airtel,29.966292
+2025-01,Tamil Nadu,BSNL,7.775426
+2025-01,Tamil Nadu,Jio,24.639667
+2025-01,Tamil Nadu,Reliance Com.,0.0
+2025-01,Tamil Nadu,Vi,14.85453
+2025-01,Uttar Pradesh (East),Airtel,36.432568
+2025-01,Uttar Pradesh (East),BSNL,8.195114
+2025-01,Uttar Pradesh (East),Jio,41.13983
+2025-01,Uttar Pradesh (East),Reliance Com.,0.0
+2025-01,Uttar Pradesh (East),Vi,15.975202
+2025-01,Uttar Pradesh (West),Airtel,18.808741
+2025-01,Uttar Pradesh (West),BSNL,5.158043
+2025-01,Uttar Pradesh (West),Jio,24.143459
+2025-01,Uttar Pradesh (West),Reliance Com.,0.0
+2025-01,Uttar Pradesh (West),Vi,14.446899
+2025-01,West Bengal,Airtel,18.310281
+2025-01,West Bengal,BSNL,2.680341
+2025-01,West Bengal,Jio,24.130088
+2025-01,West Bengal,Reliance Com.,9e-06
+2025-01,West Bengal,Vi,11.742282
+2025-02,Andhra Pradesh,Airtel,33.860754
+2025-02,Andhra Pradesh,BSNL,6.90338
+2025-02,Andhra Pradesh,Jio,31.790196
+2025-02,Andhra Pradesh,Reliance Com.,0.0
+2025-02,Andhra Pradesh,Vi,9.845623
+2025-02,Assam,Airtel,12.055507
+2025-02,Assam,BSNL,2.967914
+2025-02,Assam,Jio,9.722615
+2025-02,Assam,Reliance Com.,0.0
+2025-02,Assam,Vi,1.417678
+2025-02,Bihar,Airtel,40.895126
+2025-02,Bihar,BSNL,5.782332
+2025-02,Bihar,Jio,41.361261
+2025-02,Bihar,Reliance Com.,0.0
+2025-02,Bihar,Vi,7.65674
+2025-02,Delhi,Airtel,18.682396
+2025-02,Delhi,BSNL,0.0
+2025-02,Delhi,Jio,19.70079
+2025-02,Delhi,MTNL,0.789439
+2025-02,Delhi,Reliance Com.,1e-06
+2025-02,Delhi,Vi,16.609337
+2025-02,Gujarat,Airtel,12.352213
+2025-02,Gujarat,BSNL,3.302506
+2025-02,Gujarat,Jio,29.967554
+2025-02,Gujarat,Reliance Com.,1.3e-05
+2025-02,Gujarat,Vi,19.675139
+2025-02,Haryana,Airtel,7.197413
+2025-02,Haryana,BSNL,4.204949
+2025-02,Haryana,Jio,8.314955
+2025-02,Haryana,Reliance Com.,0.0
+2025-02,Haryana,Vi,6.369641
+2025-02,Himachal Pradesh,Airtel,3.569833
+2025-02,Himachal Pradesh,BSNL,1.672546
+2025-02,Himachal Pradesh,Jio,3.212893
+2025-02,Himachal Pradesh,Reliance Com.,0.0
+2025-02,Himachal Pradesh,Vi,0.370541
+2025-02,Jammu & Kashmir,Airtel,6.132818
+2025-02,Jammu & Kashmir,BSNL,0.862014
+2025-02,Jammu & Kashmir,Jio,4.848972
+2025-02,Jammu & Kashmir,Reliance Com.,0.0
+2025-02,Jammu & Kashmir,Vi,0.2483
+2025-02,Karnataka,Airtel,32.280135
+2025-02,Karnataka,BSNL,4.568711
+2025-02,Karnataka,Jio,24.638183
+2025-02,Karnataka,Reliance Com.,0.000411
+2025-02,Karnataka,Vi,6.678934
+2025-02,Kerala,Airtel,8.892846
+2025-02,Kerala,BSNL,8.749409
+2025-02,Kerala,Jio,10.718043
+2025-02,Kerala,Reliance Com.,0.0
+2025-02,Kerala,Vi,12.982134
+2025-02,Kolkata,Airtel,5.461847
+2025-02,Kolkata,BSNL,1.453411
+2025-02,Kolkata,Jio,10.685633
+2025-02,Kolkata,Reliance Com.,0.0
+2025-02,Kolkata,Vi,4.889056
+2025-02,Madhya Pradesh,Airtel,16.591031
+2025-02,Madhya Pradesh,BSNL,5.150121
+2025-02,Madhya Pradesh,Jio,44.977398
+2025-02,Madhya Pradesh,Reliance Com.,0.0
+2025-02,Madhya Pradesh,Vi,13.723887
+2025-02,Maharashtra,Airtel,22.587314
+2025-02,Maharashtra,BSNL,5.299872
+2025-02,Maharashtra,Jio,42.370458
+2025-02,Maharashtra,Reliance Com.,0.0
+2025-02,Maharashtra,Vi,20.415258
+2025-02,Mumbai,Airtel,10.129508
+2025-02,Mumbai,BSNL,0.0
+2025-02,Mumbai,Jio,13.045333
+2025-02,Mumbai,MTNL,0.21084
+2025-02,Mumbai,Reliance Com.,6.6e-05
+2025-02,Mumbai,Vi,10.700586
+2025-02,North East,Airtel,6.297679
+2025-02,North East,BSNL,1.287306
+2025-02,North East,Jio,4.293124
+2025-02,North East,Reliance Com.,0.0
+2025-02,North East,Vi,0.643723
+2025-02,Odisha,Airtel,11.810695
+2025-02,Odisha,BSNL,5.57342
+2025-02,Odisha,Jio,15.821044
+2025-02,Odisha,Reliance Com.,0.0
+2025-02,Odisha,Vi,1.394725
+2025-02,Punjab,Airtel,12.50033
+2025-02,Punjab,BSNL,4.060849
+2025-02,Punjab,Jio,11.328559
+2025-02,Punjab,Reliance Com.,6e-06
+2025-02,Punjab,Vi,6.058132
+2025-02,Rajasthan,Airtel,23.346647
+2025-02,Rajasthan,BSNL,5.622038
+2025-02,Rajasthan,Jio,26.301466
+2025-02,Rajasthan,Reliance Com.,8e-05
+2025-02,Rajasthan,Vi,9.218487
+2025-02,Tamil Nadu,Airtel,30.06768
+2025-02,Tamil Nadu,BSNL,7.803561
+2025-02,Tamil Nadu,Jio,24.623436
+2025-02,Tamil Nadu,Reliance Com.,0.0
+2025-02,Tamil Nadu,Vi,14.807824
+2025-02,Uttar Pradesh (East),Airtel,36.539391
+2025-02,Uttar Pradesh (East),BSNL,8.08146
+2025-02,Uttar Pradesh (East),Jio,41.378733
+2025-02,Uttar Pradesh (East),Reliance Com.,0.0
+2025-02,Uttar Pradesh (East),Vi,16.061155
+2025-02,Uttar Pradesh (West),Airtel,18.89387
+2025-02,Uttar Pradesh (West),BSNL,4.995971
+2025-02,Uttar Pradesh (West),Jio,24.260684
+2025-02,Uttar Pradesh (West),Reliance Com.,0.0
+2025-02,Uttar Pradesh (West),Vi,14.411142
+2025-02,West Bengal,Airtel,18.414246
+2025-02,West Bengal,BSNL,2.669657
+2025-02,West Bengal,Jio,24.227775
+2025-02,West Bengal,Reliance Com.,9e-06
+2025-02,West Bengal,Vi,11.722068
+2025-03,Andhra Pradesh,Airtel,33.923195
+2025-03,Andhra Pradesh,BSNL,6.937453
+2025-03,Andhra Pradesh,Jio,31.776074
+2025-03,Andhra Pradesh,Reliance Com.,0.0
+2025-03,Andhra Pradesh,Vi,9.699287
+2025-03,Assam,Airtel,12.241287
+2025-03,Assam,BSNL,2.970848
+2025-03,Assam,Jio,9.72658
+2025-03,Assam,Reliance Com.,0.0
+2025-03,Assam,Vi,1.420096
+2025-03,Bihar,Airtel,41.096191
+2025-03,Bihar,BSNL,5.771775
+2025-03,Bihar,Jio,41.730845
+2025-03,Bihar,Reliance Com.,0.0
+2025-03,Bihar,Vi,7.727548
+2025-03,Delhi,Airtel,18.771602
+2025-03,Delhi,Jio,19.802703
+2025-03,Delhi,MTNL,0.789314
+2025-03,Delhi,Reliance Com.,1e-06
+2025-03,Delhi,Vi,16.756217
+2025-03,Gujarat,Airtel,12.359251
+2025-03,Gujarat,BSNL,3.266954
+2025-03,Gujarat,Jio,30.117232
+2025-03,Gujarat,Reliance Com.,1e-06
+2025-03,Gujarat,Vi,19.629831
+2025-03,Haryana,Airtel,7.245664
+2025-03,Haryana,BSNL,4.212938
+2025-03,Haryana,Jio,8.303012
+2025-03,Haryana,Reliance Com.,0.0
+2025-03,Haryana,Vi,6.365079
+2025-03,Himachal Pradesh,Airtel,3.575615
+2025-03,Himachal Pradesh,BSNL,1.682282
+2025-03,Himachal Pradesh,Jio,3.216541
+2025-03,Himachal Pradesh,Reliance Com.,0.0
+2025-03,Himachal Pradesh,Vi,0.379892
+2025-03,Jammu & Kashmir,Airtel,6.179009
+2025-03,Jammu & Kashmir,BSNL,0.866466
+2025-03,Jammu & Kashmir,Jio,4.873069
+2025-03,Jammu & Kashmir,Reliance Com.,0.0
+2025-03,Jammu & Kashmir,Vi,0.262607
+2025-03,Karnataka,Airtel,32.306447
+2025-03,Karnataka,BSNL,4.573403
+2025-03,Karnataka,Jio,24.786795
+2025-03,Karnataka,Reliance Com.,0.000412
+2025-03,Karnataka,Vi,6.628032
+2025-03,Kerala,Airtel,8.91586
+2025-03,Kerala,BSNL,8.780341
+2025-03,Kerala,Jio,10.699305
+2025-03,Kerala,Reliance Com.,0.0
+2025-03,Kerala,Vi,12.920924
+2025-03,Kolkata,Airtel,5.435465
+2025-03,Kolkata,BSNL,1.454781
+2025-03,Kolkata,Jio,10.710207
+2025-03,Kolkata,Reliance Com.,0.0
+2025-03,Kolkata,Vi,4.851202
+2025-03,Madhya Pradesh,Airtel,16.642059
+2025-03,Madhya Pradesh,BSNL,5.164051
+2025-03,Madhya Pradesh,Jio,45.194727
+2025-03,Madhya Pradesh,Reliance Com.,0.0
+2025-03,Madhya Pradesh,Vi,13.599147
+2025-03,Maharashtra,Airtel,22.583417
+2025-03,Maharashtra,BSNL,5.301279
+2025-03,Maharashtra,Jio,42.565948
+2025-03,Maharashtra,Reliance Com.,0.0
+2025-03,Maharashtra,Vi,20.309525
+2025-03,Mumbai,Airtel,10.12425
+2025-03,Mumbai,Jio,13.172111
+2025-03,Mumbai,MTNL,0.208915
+2025-03,Mumbai,Reliance Com.,5.6e-05
+2025-03,Mumbai,Vi,10.7112
+2025-03,North East,Airtel,6.419608
+2025-03,North East,BSNL,1.290499
+2025-03,North East,Jio,4.305145
+2025-03,North East,Reliance Com.,0.0
+2025-03,North East,Vi,0.637041
+2025-03,Odisha,Airtel,11.996212
+2025-03,Odisha,BSNL,5.573279
+2025-03,Odisha,Jio,15.956645
+2025-03,Odisha,Reliance Com.,0.0
+2025-03,Odisha,Vi,1.397972
+2025-03,Punjab,Airtel,12.564173
+2025-03,Punjab,BSNL,4.092007
+2025-03,Punjab,Jio,11.347016
+2025-03,Punjab,Reliance Com.,6e-06
+2025-03,Punjab,Vi,6.037566
+2025-03,Rajasthan,Airtel,23.434836
+2025-03,Rajasthan,BSNL,5.634425
+2025-03,Rajasthan,Jio,26.378934
+2025-03,Rajasthan,Reliance Com.,8.1e-05
+2025-03,Rajasthan,Vi,9.173311
+2025-03,Tamil Nadu,Airtel,30.155175
+2025-03,Tamil Nadu,BSNL,7.783902
+2025-03,Tamil Nadu,Jio,24.608262
+2025-03,Tamil Nadu,Reliance Com.,0.0
+2025-03,Tamil Nadu,Vi,14.731787
+2025-03,Uttar Pradesh (East),Airtel,36.48463
+2025-03,Uttar Pradesh (East),BSNL,8.081876
+2025-03,Uttar Pradesh (East),Jio,41.697984
+2025-03,Uttar Pradesh (East),Reliance Com.,0.0
+2025-03,Uttar Pradesh (East),Vi,16.128148
+2025-03,Uttar Pradesh (West),Airtel,18.885824
+2025-03,Uttar Pradesh (West),BSNL,4.984322
+2025-03,Uttar Pradesh (West),Jio,24.399462
+2025-03,Uttar Pradesh (West),Reliance Com.,0.0
+2025-03,Uttar Pradesh (West),Vi,14.371653
+2025-03,West Bengal,Airtel,18.464267
+2025-03,West Bengal,BSNL,2.637783
+2025-03,West Bengal,Jio,24.395255
+2025-03,West Bengal,Reliance Com.,9e-06
+2025-03,West Bengal,Vi,11.620668
+2025-04,Andhra Pradesh,Airtel,33.965795
+2025-04,Andhra Pradesh,BSNL,6.939168
+2025-04,Andhra Pradesh,Jio,31.871384
+2025-04,Andhra Pradesh,Reliance Com.,0.0
+2025-04,Andhra Pradesh,Vi,9.690229
+2025-04,Assam,Airtel,12.314102
+2025-04,Assam,BSNL,2.969614
+2025-04,Assam,Jio,9.7528
+2025-04,Assam,Vi,1.42224
+2025-04,Bihar,Airtel,40.967773
+2025-04,Bihar,BSNL,5.752352
+2025-04,Bihar,Jio,42.10619
+2025-04,Bihar,Reliance Com.,0.0
+2025-04,Bihar,Vi,7.78122
+2025-04,Delhi,Airtel,18.877637
+2025-04,Delhi,Jio,19.89244
+2025-04,Delhi,MTNL,0.788984
+2025-04,Delhi,Reliance Com.,1e-06
+2025-04,Delhi,Vi,16.796269
+2025-04,Gujarat,Airtel,12.401101
+2025-04,Gujarat,BSNL,3.260886
+2025-04,Gujarat,Jio,30.453865
+2025-04,Gujarat,Reliance Com.,1e-06
+2025-04,Gujarat,Vi,19.680582
+2025-04,Haryana,Airtel,7.256973
+2025-04,Haryana,BSNL,4.199581
+2025-04,Haryana,Jio,8.333583
+2025-04,Haryana,Reliance Com.,0.0
+2025-04,Haryana,Vi,6.337736
+2025-04,Himachal Pradesh,Airtel,3.575366
+2025-04,Himachal Pradesh,BSNL,1.686251
+2025-04,Himachal Pradesh,Jio,3.230655
+2025-04,Himachal Pradesh,Reliance Com.,0.0
+2025-04,Himachal Pradesh,Vi,0.381498
+2025-04,Jammu & Kashmir,Airtel,6.259328
+2025-04,Jammu & Kashmir,BSNL,0.865999
+2025-04,Jammu & Kashmir,Jio,4.921318
+2025-04,Jammu & Kashmir,Reliance Com.,0.0
+2025-04,Jammu & Kashmir,Vi,0.266116
+2025-04,Karnataka,Airtel,32.337705
+2025-04,Karnataka,BSNL,4.570631
+2025-04,Karnataka,Jio,24.907184
+2025-04,Karnataka,Reliance Com.,0.00041
+2025-04,Karnataka,Vi,6.737615
+2025-04,Kerala,Airtel,8.97947
+2025-04,Kerala,BSNL,8.786312
+2025-04,Kerala,Jio,10.775087
+2025-04,Kerala,Reliance Com.,0.0
+2025-04,Kerala,Vi,12.886334
+2025-04,Kolkata,Airtel,5.414409
+2025-04,Kolkata,BSNL,1.455425
+2025-04,Kolkata,Jio,10.767827
+2025-04,Kolkata,Reliance Com.,0.0
+2025-04,Kolkata,Vi,4.797574
+2025-04,Madhya Pradesh,Airtel,16.632103
+2025-04,Madhya Pradesh,BSNL,5.12994
+2025-04,Madhya Pradesh,Jio,45.566747
+2025-04,Madhya Pradesh,Reliance Com.,0.0
+2025-04,Madhya Pradesh,Vi,13.390619
+2025-04,Maharashtra,Airtel,22.616457
+2025-04,Maharashtra,BSNL,5.288032
+2025-04,Maharashtra,Jio,42.699088
+2025-04,Maharashtra,Reliance Com.,0.0
+2025-04,Maharashtra,Vi,20.208191
+2025-04,Mumbai,Airtel,10.117466
+2025-04,Mumbai,Jio,12.943992
+2025-04,Mumbai,MTNL,0.141577
+2025-04,Mumbai,Reliance Com.,6.4e-05
+2025-04,Mumbai,Vi,10.717031
+2025-04,North East,Airtel,6.441774
+2025-04,North East,BSNL,1.290594
+2025-04,North East,Jio,4.322201
+2025-04,North East,Reliance Com.,0.0
+2025-04,North East,Vi,0.629682
+2025-04,Odisha,Airtel,12.000051
+2025-04,Odisha,BSNL,5.565278
+2025-04,Odisha,Jio,16.109743
+2025-04,Odisha,Reliance Com.,0.0
+2025-04,Odisha,Vi,1.404631
+2025-04,Punjab,Airtel,12.53676
+2025-04,Punjab,BSNL,4.082258
+2025-04,Punjab,Jio,11.396751
+2025-04,Punjab,Reliance Com.,7e-06
+2025-04,Punjab,Vi,5.987467
+2025-04,Rajasthan,Airtel,23.398032
+2025-04,Rajasthan,BSNL,5.626191
+2025-04,Rajasthan,Jio,26.522578
+2025-04,Rajasthan,Reliance Com.,7.8e-05
+2025-04,Rajasthan,Vi,9.12285
+2025-04,Tamil Nadu,Airtel,30.287993
+2025-04,Tamil Nadu,BSNL,7.758526
+2025-04,Tamil Nadu,Jio,24.674009
+2025-04,Tamil Nadu,Reliance Com.,0.0
+2025-04,Tamil Nadu,Vi,14.592467
+2025-04,Uttar Pradesh (East),Airtel,36.295702
+2025-04,Uttar Pradesh (East),BSNL,8.065974
+2025-04,Uttar Pradesh (East),Jio,42.010696
+2025-04,Uttar Pradesh (East),Reliance Com.,0.0
+2025-04,Uttar Pradesh (East),Vi,16.049712
+2025-04,Uttar Pradesh (West),Airtel,18.828814
+2025-04,Uttar Pradesh (West),BSNL,4.979572
+2025-04,Uttar Pradesh (West),Jio,24.576722
+2025-04,Uttar Pradesh (West),Reliance Com.,0.0
+2025-04,Uttar Pradesh (West),Vi,14.284138
+2025-04,West Bengal,Airtel,18.469884
+2025-04,West Bengal,BSNL,2.63308
+2025-04,West Bengal,Jio,24.57383
+2025-04,West Bengal,Reliance Com.,8e-06
+2025-04,West Bengal,Vi,11.546912
+2025-05,Andhra Pradesh,Airtel,34.048191
+2025-05,Andhra Pradesh,BSNL,6.928049
+2025-05,Andhra Pradesh,Jio,31.945214
+2025-05,Andhra Pradesh,Reliance Com.,0.0
+2025-05,Andhra Pradesh,Vi,9.640343
+2025-05,Assam,Airtel,12.293151
+2025-05,Assam,BSNL,2.963344
+2025-05,Assam,Jio,9.758191
+2025-05,Assam,Vi,1.434019
+2025-05,Bihar,Airtel,40.988647
+2025-05,Bihar,BSNL,5.724768
+2025-05,Bihar,Jio,42.434492
+2025-05,Bihar,Reliance Com.,0.0
+2025-05,Bihar,Vi,7.830567
+2025-05,Delhi,Airtel,18.95597
+2025-05,Delhi,Jio,19.955909
+2025-05,Delhi,MTNL,0.320183
+2025-05,Delhi,Reliance Com.,1e-06
+2025-05,Delhi,Vi,16.66896
+2025-05,Gujarat,Airtel,12.410627
+2025-05,Gujarat,BSNL,3.251401
+2025-05,Gujarat,Jio,30.77174
+2025-05,Gujarat,Reliance Com.,1e-06
+2025-05,Gujarat,Vi,19.779837
+2025-05,Haryana,Airtel,7.297408
+2025-05,Haryana,BSNL,4.235843
+2025-05,Haryana,Jio,8.354396
+2025-05,Haryana,Reliance Com.,0.0
+2025-05,Haryana,Vi,6.326307
+2025-05,Himachal Pradesh,Airtel,3.573207
+2025-05,Himachal Pradesh,BSNL,1.673678
+2025-05,Himachal Pradesh,Jio,3.233151
+2025-05,Himachal Pradesh,Reliance Com.,0.0
+2025-05,Himachal Pradesh,Vi,0.381278
+2025-05,Jammu & Kashmir,Airtel,6.226341
+2025-05,Jammu & Kashmir,BSNL,0.862849
+2025-05,Jammu & Kashmir,Jio,4.939802
+2025-05,Jammu & Kashmir,Reliance Com.,0.0
+2025-05,Jammu & Kashmir,Vi,0.262255
+2025-05,Karnataka,Airtel,32.353587
+2025-05,Karnataka,BSNL,4.563424
+2025-05,Karnataka,Jio,25.059651
+2025-05,Karnataka,Reliance Com.,0.000404
+2025-05,Karnataka,Vi,6.727033
+2025-05,Kerala,Airtel,9.053445
+2025-05,Kerala,BSNL,8.768554
+2025-05,Kerala,Jio,10.785088
+2025-05,Kerala,Reliance Com.,0.0
+2025-05,Kerala,Vi,12.858619
+2025-05,Kolkata,Airtel,5.388945
+2025-05,Kolkata,BSNL,1.454009
+2025-05,Kolkata,Jio,10.802359
+2025-05,Kolkata,Reliance Com.,0.0
+2025-05,Kolkata,Vi,4.768376
+2025-05,Madhya Pradesh,Airtel,16.64045
+2025-05,Madhya Pradesh,BSNL,5.092733
+2025-05,Madhya Pradesh,Jio,45.986829
+2025-05,Madhya Pradesh,Reliance Com.,0.0
+2025-05,Madhya Pradesh,Vi,13.333801
+2025-05,Maharashtra,Airtel,22.643568
+2025-05,Maharashtra,BSNL,5.270399
+2025-05,Maharashtra,Jio,42.862044
+2025-05,Maharashtra,Reliance Com.,0.0
+2025-05,Maharashtra,Vi,20.236102
+2025-05,Mumbai,Airtel,10.09829
+2025-05,Mumbai,Jio,12.961608
+2025-05,Mumbai,MTNL,0.139566
+2025-05,Mumbai,Reliance Com.,6.5e-05
+2025-05,Mumbai,Vi,10.718766
+2025-05,North East,Airtel,6.45366
+2025-05,North East,BSNL,1.287918
+2025-05,North East,Jio,4.359535
+2025-05,North East,Reliance Com.,0.0
+2025-05,North East,Vi,0.624589
+2025-05,Odisha,Airtel,12.003744
+2025-05,Odisha,BSNL,5.556906
+2025-05,Odisha,Jio,16.263873
+2025-05,Odisha,Reliance Com.,0.0
+2025-05,Odisha,Vi,1.423473
+2025-05,Punjab,Airtel,12.534759
+2025-05,Punjab,BSNL,4.075609
+2025-05,Punjab,Jio,11.400335
+2025-05,Punjab,Reliance Com.,7e-06
+2025-05,Punjab,Vi,5.94004
+2025-05,Rajasthan,Airtel,23.389579
+2025-05,Rajasthan,BSNL,5.619511
+2025-05,Rajasthan,Jio,26.617594
+2025-05,Rajasthan,Reliance Com.,5.2e-05
+2025-05,Rajasthan,Vi,9.091447
+2025-05,Tamil Nadu,Airtel,30.397167
+2025-05,Tamil Nadu,BSNL,7.783965
+2025-05,Tamil Nadu,Jio,24.725577
+2025-05,Tamil Nadu,Reliance Com.,0.0
+2025-05,Tamil Nadu,Vi,14.580242
+2025-05,Uttar Pradesh (East),Airtel,36.260483
+2025-05,Uttar Pradesh (East),BSNL,8.062697
+2025-05,Uttar Pradesh (East),Jio,42.384979
+2025-05,Uttar Pradesh (East),Reliance Com.,0.0
+2025-05,Uttar Pradesh (East),Vi,16.039247
+2025-05,Uttar Pradesh (West),Airtel,18.796958
+2025-05,Uttar Pradesh (West),BSNL,4.974408
+2025-05,Uttar Pradesh (West),Jio,24.754486
+2025-05,Uttar Pradesh (West),Reliance Com.,0.0
+2025-05,Uttar Pradesh (West),Vi,14.260491
+2025-05,West Bengal,Airtel,18.442139
+2025-05,West Bengal,BSNL,2.619945
+2025-05,West Bengal,Jio,24.751903
+2025-05,West Bengal,Reliance Com.,9e-06
+2025-05,West Bengal,Vi,11.511218
+2025-06,Andhra Pradesh,Airtel,34.242244
+2025-06,Andhra Pradesh,BSNL,6.91485
+2025-06,Andhra Pradesh,Jio,31.919256
+2025-06,Andhra Pradesh,Reliance Com.,0.0
+2025-06,Andhra Pradesh,Vi,9.596019
+2025-06,Assam,Airtel,12.307089
+2025-06,Assam,BSNL,2.949537
+2025-06,Assam,Jio,9.755628
+2025-06,Assam,Vi,1.429694
+2025-06,Bihar,Airtel,40.991403
+2025-06,Bihar,BSNL,5.685861
+2025-06,Bihar,Jio,42.682509
+2025-06,Bihar,Reliance Com.,0.0
+2025-06,Bihar,Vi,7.85806
+2025-06,Delhi,Airtel,19.006627
+2025-06,Delhi,Jio,19.893256
+2025-06,Delhi,MTNL,0.174758
+2025-06,Delhi,Reliance Com.,1e-06
+2025-06,Delhi,Vi,16.728046
+2025-06,Gujarat,Airtel,12.42085
+2025-06,Gujarat,BSNL,3.240893
+2025-06,Gujarat,Jio,31.098753
+2025-06,Gujarat,Reliance Com.,1e-06
+2025-06,Gujarat,Vi,19.750613
+2025-06,Haryana,Airtel,7.337692
+2025-06,Haryana,BSNL,4.254279
+2025-06,Haryana,Jio,8.352577
+2025-06,Haryana,Reliance Com.,0.0
+2025-06,Haryana,Vi,6.310748
+2025-06,Himachal Pradesh,Airtel,3.599301
+2025-06,Himachal Pradesh,BSNL,1.679271
+2025-06,Himachal Pradesh,Jio,3.234729
+2025-06,Himachal Pradesh,Reliance Com.,0.0
+2025-06,Himachal Pradesh,Vi,0.381258
+2025-06,Jammu & Kashmir,Airtel,6.315109
+2025-06,Jammu & Kashmir,BSNL,0.861736
+2025-06,Jammu & Kashmir,Jio,4.999647
+2025-06,Jammu & Kashmir,Reliance Com.,0.0
+2025-06,Jammu & Kashmir,Vi,0.259065
+2025-06,Karnataka,Airtel,32.449731
+2025-06,Karnataka,BSNL,4.505756
+2025-06,Karnataka,Jio,25.162401
+2025-06,Karnataka,Reliance Com.,0.000402
+2025-06,Karnataka,Vi,6.851977
+2025-06,Kerala,Airtel,9.103787
+2025-06,Kerala,BSNL,8.774237
+2025-06,Kerala,Jio,10.803334
+2025-06,Kerala,Reliance Com.,0.0
+2025-06,Kerala,Vi,12.845818
+2025-06,Kolkata,Airtel,5.374126
+2025-06,Kolkata,BSNL,1.373028
+2025-06,Kolkata,Jio,10.795156
+2025-06,Kolkata,Reliance Com.,0.0
+2025-06,Kolkata,Vi,4.754217
+2025-06,Madhya Pradesh,Airtel,16.695435
+2025-06,Madhya Pradesh,BSNL,5.056025
+2025-06,Madhya Pradesh,Jio,46.412887
+2025-06,Madhya Pradesh,Reliance Com.,0.0
+2025-06,Madhya Pradesh,Vi,13.277301
+2025-06,Maharashtra,Airtel,22.744325
+2025-06,Maharashtra,BSNL,5.251965
+2025-06,Maharashtra,Jio,42.921671
+2025-06,Maharashtra,Reliance Com.,0.0
+2025-06,Maharashtra,Vi,20.282509
+2025-06,Mumbai,Airtel,10.080637
+2025-06,Mumbai,Jio,12.93894
+2025-06,Mumbai,MTNL,0.132334
+2025-06,Mumbai,Reliance Com.,5.8e-05
+2025-06,Mumbai,Vi,10.725076
+2025-06,North East,Airtel,6.457193
+2025-06,North East,BSNL,1.282201
+2025-06,North East,Jio,4.361273
+2025-06,North East,Reliance Com.,0.0
+2025-06,North East,Vi,0.627363
+2025-06,Odisha,Airtel,11.991403
+2025-06,Odisha,BSNL,5.540622
+2025-06,Odisha,Jio,16.361162
+2025-06,Odisha,Reliance Com.,0.0
+2025-06,Odisha,Vi,1.428049
+2025-06,Punjab,Airtel,12.553073
+2025-06,Punjab,BSNL,4.072133
+2025-06,Punjab,Jio,11.386214
+2025-06,Punjab,Reliance Com.,7e-06
+2025-06,Punjab,Vi,5.888323
+2025-06,Rajasthan,Airtel,23.414504
+2025-06,Rajasthan,BSNL,5.617556
+2025-06,Rajasthan,Jio,26.815995
+2025-06,Rajasthan,Reliance Com.,5.1e-05
+2025-06,Rajasthan,Vi,8.984641
+2025-06,Tamil Nadu,Airtel,30.506366
+2025-06,Tamil Nadu,BSNL,7.763268
+2025-06,Tamil Nadu,Jio,24.728678
+2025-06,Tamil Nadu,Reliance Com.,0.0
+2025-06,Tamil Nadu,Vi,14.524173
+2025-06,Uttar Pradesh (East),Airtel,36.14233
+2025-06,Uttar Pradesh (East),BSNL,8.063891
+2025-06,Uttar Pradesh (East),Jio,42.620661
+2025-06,Uttar Pradesh (East),Reliance Com.,0.0
+2025-06,Uttar Pradesh (East),Vi,16.002747
+2025-06,Uttar Pradesh (West),Airtel,18.79003
+2025-06,Uttar Pradesh (West),BSNL,4.975788
+2025-06,Uttar Pradesh (West),Jio,24.890351
+2025-06,Uttar Pradesh (West),Reliance Com.,0.0
+2025-06,Uttar Pradesh (West),Vi,14.239513
+2025-06,West Bengal,Airtel,18.490543
+2025-06,West Bengal,BSNL,2.601347
+2025-06,West Bengal,Jio,24.886458
+2025-06,West Bengal,Reliance Com.,9e-06
+2025-06,West Bengal,Vi,11.473984
+2025-07,Andhra Pradesh,Airtel,34.321932
+2025-07,Andhra Pradesh,BSNL,6.916286
+2025-07,Andhra Pradesh,Jio,31.730391
+2025-07,Andhra Pradesh,Reliance Com.,0.0
+2025-07,Andhra Pradesh,Vi,9.503297
+2025-07,Assam,Airtel,12.351382
+2025-07,Assam,BSNL,2.925869
+2025-07,Assam,Jio,9.749921
+2025-07,Assam,Vi,1.442516
+2025-07,Bihar,Airtel,40.807978
+2025-07,Bihar,BSNL,5.648429
+2025-07,Bihar,Jio,42.460057
+2025-07,Bihar,Reliance Com.,0.0
+2025-07,Bihar,Vi,7.949346
+2025-07,Delhi,Airtel,19.071921
+2025-07,Delhi,Jio,20.02706
+2025-07,Delhi,MTNL,0.174277
+2025-07,Delhi,Reliance Com.,2e-06
+2025-07,Delhi,Vi,16.650505
+2025-07,Gujarat,Airtel,12.555074
+2025-07,Gujarat,BSNL,3.231672
+2025-07,Gujarat,Jio,31.429998
+2025-07,Gujarat,Reliance Com.,1e-06
+2025-07,Gujarat,Vi,19.70207
+2025-07,Haryana,Airtel,7.346147
+2025-07,Haryana,BSNL,4.281565
+2025-07,Haryana,Jio,8.312701
+2025-07,Haryana,Reliance Com.,0.0
+2025-07,Haryana,Vi,6.300847
+2025-07,Himachal Pradesh,Airtel,3.608108
+2025-07,Himachal Pradesh,BSNL,1.684645
+2025-07,Himachal Pradesh,Jio,3.239834
+2025-07,Himachal Pradesh,Reliance Com.,0.0
+2025-07,Himachal Pradesh,Vi,0.383681
+2025-07,Jammu & Kashmir,Airtel,6.373463
+2025-07,Jammu & Kashmir,BSNL,0.863591
+2025-07,Jammu & Kashmir,Jio,5.158575
+2025-07,Jammu & Kashmir,Reliance Com.,0.0
+2025-07,Jammu & Kashmir,Vi,0.25492
+2025-07,Karnataka,Airtel,32.466518
+2025-07,Karnataka,BSNL,4.502365
+2025-07,Karnataka,Jio,25.208588
+2025-07,Karnataka,Reliance Com.,0.000402
+2025-07,Karnataka,Vi,6.936855
+2025-07,Kerala,Airtel,9.177773
+2025-07,Kerala,BSNL,8.789243
+2025-07,Kerala,Jio,10.858996
+2025-07,Kerala,Reliance Com.,4e-06
+2025-07,Kerala,Vi,12.828062
+2025-07,Kolkata,Airtel,5.319701
+2025-07,Kolkata,BSNL,1.365363
+2025-07,Kolkata,Jio,10.872556
+2025-07,Kolkata,Reliance Com.,0.0
+2025-07,Kolkata,Vi,4.774683
+2025-07,Madhya Pradesh,Airtel,16.736923
+2025-07,Madhya Pradesh,BSNL,5.03442
+2025-07,Madhya Pradesh,Jio,46.554116
+2025-07,Madhya Pradesh,Reliance Com.,0.0
+2025-07,Madhya Pradesh,Vi,13.253296
+2025-07,Maharashtra,Airtel,22.837997
+2025-07,Maharashtra,BSNL,5.221931
+2025-07,Maharashtra,Jio,42.754621
+2025-07,Maharashtra,Reliance Com.,0.0
+2025-07,Maharashtra,Vi,20.296273
+2025-07,Mumbai,Airtel,10.087725
+2025-07,Mumbai,Jio,13.03434
+2025-07,Mumbai,MTNL,0.130343
+2025-07,Mumbai,Reliance Com.,5.8e-05
+2025-07,Mumbai,Vi,10.707338
+2025-07,North East,Airtel,6.459452
+2025-07,North East,BSNL,1.276976
+2025-07,North East,Jio,4.397036
+2025-07,North East,Reliance Com.,0.0
+2025-07,North East,Vi,0.625765
+2025-07,Odisha,Airtel,11.982404
+2025-07,Odisha,BSNL,5.529977
+2025-07,Odisha,Jio,16.420531
+2025-07,Odisha,Reliance Com.,0.0
+2025-07,Odisha,Vi,1.454416
+2025-07,Punjab,Airtel,12.530737
+2025-07,Punjab,BSNL,4.052811
+2025-07,Punjab,Jio,11.371007
+2025-07,Punjab,Reliance Com.,7e-06
+2025-07,Punjab,Vi,5.860493
+2025-07,Rajasthan,Airtel,23.418747
+2025-07,Rajasthan,BSNL,5.624794
+2025-07,Rajasthan,Jio,26.733882
+2025-07,Rajasthan,Reliance Com.,5e-05
+2025-07,Rajasthan,Vi,8.886044
+2025-07,Tamil Nadu,Airtel,30.671841
+2025-07,Tamil Nadu,BSNL,7.786672
+2025-07,Tamil Nadu,Jio,24.574594
+2025-07,Tamil Nadu,Reliance Com.,0.0
+2025-07,Tamil Nadu,Vi,14.502108
+2025-07,Uttar Pradesh (East),Airtel,36.081574
+2025-07,Uttar Pradesh (East),BSNL,8.069909
+2025-07,Uttar Pradesh (East),Jio,42.684115
+2025-07,Uttar Pradesh (East),Reliance Com.,0.0
+2025-07,Uttar Pradesh (East),Vi,15.968617
+2025-07,Uttar Pradesh (West),Airtel,18.821303
+2025-07,Uttar Pradesh (West),BSNL,4.973433
+2025-07,Uttar Pradesh (West),Jio,24.897176
+2025-07,Uttar Pradesh (West),Reliance Com.,0.0
+2025-07,Uttar Pradesh (West),Vi,14.162137
+2025-07,West Bengal,Airtel,18.449535
+2025-07,West Bengal,BSNL,2.583586
+2025-07,West Bengal,Jio,25.034395
+2025-07,West Bengal,Reliance Com.,9e-06
+2025-07,West Bengal,Vi,11.416726
+2025-08,Andhra Pradesh,Airtel,34.324394
+2025-08,Andhra Pradesh,BSNL,7.145108
+2025-08,Andhra Pradesh,Jio,31.680474
+2025-08,Andhra Pradesh,Reliance Com.,0.0
+2025-08,Andhra Pradesh,Vi,9.449201
+2025-08,Assam,Airtel,12.395925
+2025-08,Assam,BSNL,2.985454
+2025-08,Assam,Jio,9.756836
+2025-08,Assam,Vi,1.455241
+2025-08,Bihar,Airtel,40.849847
+2025-08,Bihar,BSNL,5.67059
+2025-08,Bihar,Jio,42.759124
+2025-08,Bihar,Reliance Com.,0.0
+2025-08,Bihar,Vi,7.895064
+2025-08,Delhi,Airtel,19.131497
+2025-08,Delhi,Jio,20.188419
+2025-08,Delhi,MTNL,0.173896
+2025-08,Delhi,Reliance Com.,2e-06
+2025-08,Delhi,Vi,16.684556
+2025-08,Gujarat,Airtel,12.577571
+2025-08,Gujarat,BSNL,3.270353
+2025-08,Gujarat,Jio,31.596608
+2025-08,Gujarat,Reliance Com.,1e-06
+2025-08,Gujarat,Vi,19.601026
+2025-08,Haryana,Airtel,7.385349
+2025-08,Haryana,BSNL,4.344316
+2025-08,Haryana,Jio,8.336557
+2025-08,Haryana,Reliance Com.,0.0
+2025-08,Haryana,Vi,6.283096
+2025-08,Himachal Pradesh,Airtel,3.638457
+2025-08,Himachal Pradesh,BSNL,1.734975
+2025-08,Himachal Pradesh,Jio,3.284943
+2025-08,Himachal Pradesh,Reliance Com.,0.0
+2025-08,Himachal Pradesh,Vi,0.386776
+2025-08,Jammu & Kashmir,Airtel,6.366434
+2025-08,Jammu & Kashmir,BSNL,0.868064
+2025-08,Jammu & Kashmir,Jio,5.215584
+2025-08,Jammu & Kashmir,Reliance Com.,0.0
+2025-08,Jammu & Kashmir,Vi,0.257671
+2025-08,Karnataka,Airtel,32.517839
+2025-08,Karnataka,BSNL,4.577062
+2025-08,Karnataka,Jio,25.355502
+2025-08,Karnataka,Reliance Com.,0.000398
+2025-08,Karnataka,Vi,7.143986
+2025-08,Kerala,Airtel,9.239679
+2025-08,Kerala,BSNL,8.882915
+2025-08,Kerala,Jio,10.880877
+2025-08,Kerala,Reliance Com.,4e-06
+2025-08,Kerala,Vi,12.800992
+2025-08,Kolkata,Airtel,5.307971
+2025-08,Kolkata,BSNL,1.412094
+2025-08,Kolkata,Jio,10.856699
+2025-08,Kolkata,Reliance Com.,0.0
+2025-08,Kolkata,Vi,4.773654
+2025-08,Madhya Pradesh,Airtel,16.763182
+2025-08,Madhya Pradesh,BSNL,5.097504
+2025-08,Madhya Pradesh,Jio,46.904836
+2025-08,Madhya Pradesh,Reliance Com.,0.0
+2025-08,Madhya Pradesh,Vi,13.205304
+2025-08,Maharashtra,Airtel,22.917455
+2025-08,Maharashtra,BSNL,5.269712
+2025-08,Maharashtra,Jio,42.750188
+2025-08,Maharashtra,Reliance Com.,0.0
+2025-08,Maharashtra,Vi,20.412459
+2025-08,Mumbai,Airtel,10.087793
+2025-08,Mumbai,Jio,13.18132
+2025-08,Mumbai,MTNL,0.128673
+2025-08,Mumbai,Reliance Com.,5.5e-05
+2025-08,Mumbai,Vi,10.711565
+2025-08,North East,Airtel,6.456645
+2025-08,North East,BSNL,1.2654
+2025-08,North East,Jio,4.405505
+2025-08,North East,Reliance Com.,0.0
+2025-08,North East,Vi,0.623613
+2025-08,Odisha,Airtel,12.04118
+2025-08,Odisha,BSNL,5.558768
+2025-08,Odisha,Jio,16.569457
+2025-08,Odisha,Reliance Com.,0.0
+2025-08,Odisha,Vi,1.464721
+2025-08,Punjab,Airtel,12.541673
+2025-08,Punjab,BSNL,4.073746
+2025-08,Punjab,Jio,11.344386
+2025-08,Punjab,Reliance Com.,6e-06
+2025-08,Punjab,Vi,5.816725
+2025-08,Rajasthan,Airtel,23.350479
+2025-08,Rajasthan,BSNL,5.706894
+2025-08,Rajasthan,Jio,26.84021
+2025-08,Rajasthan,Reliance Com.,5.2e-05
+2025-08,Rajasthan,Vi,8.804377
+2025-08,Tamil Nadu,Airtel,30.791628
+2025-08,Tamil Nadu,BSNL,7.899317
+2025-08,Tamil Nadu,Jio,24.596968
+2025-08,Tamil Nadu,Reliance Com.,0.0
+2025-08,Tamil Nadu,Vi,14.450929
+2025-08,Uttar Pradesh (East),Airtel,35.998468
+2025-08,Uttar Pradesh (East),BSNL,8.263805
+2025-08,Uttar Pradesh (East),Jio,42.928104
+2025-08,Uttar Pradesh (East),Reliance Com.,0.0
+2025-08,Uttar Pradesh (East),Vi,15.93181
+2025-08,Uttar Pradesh (West),Airtel,18.851882
+2025-08,Uttar Pradesh (West),BSNL,5.104295
+2025-08,Uttar Pradesh (West),Jio,24.935214
+2025-08,Uttar Pradesh (West),Reliance Com.,0.0
+2025-08,Uttar Pradesh (West),Vi,14.074444
+2025-08,West Bengal,Airtel,18.438974
+2025-08,West Bengal,BSNL,2.618398
+2025-08,West Bengal,Jio,25.085842
+2025-08,West Bengal,Reliance Com.,8e-06
+2025-08,West Bengal,Vi,11.323801
+2025-11,Andhra Pradesh,Airtel,34.47597
+2025-11,Andhra Pradesh,BSNL,7.440211
+2025-11,Andhra Pradesh,Jio,31.885087
+2025-11,Andhra Pradesh,Reliance Com.,0.0
+2025-11,Andhra Pradesh,Vi,9.0311
+2025-11,Assam,Airtel,12.474233
+2025-11,Assam,BSNL,2.955717
+2025-11,Assam,Jio,9.839724
+2025-11,Assam,Reliance Com.,0.0
+2025-11,Assam,Vi,1.453097
+2025-11,Bihar,Airtel,41.235059
+2025-11,Bihar,BSNL,5.654203
+2025-11,Bihar,Jio,43.721379
+2025-11,Bihar,Reliance Com.,0.0
+2025-11,Bihar,Vi,7.574
+2025-11,Delhi,Airtel,19.289107
+2025-11,Delhi,BSNL,0.0
+2025-11,Delhi,Jio,20.362063
+2025-11,Delhi,MTNL,0.137855
+2025-11,Delhi,Reliance Com.,2e-06
+2025-11,Delhi,Vi,16.498393
+2025-11,Gujarat,Airtel,12.811317
+2025-11,Gujarat,BSNL,3.310283
+2025-11,Gujarat,Jio,31.939314
+2025-11,Gujarat,Reliance Com.,1e-06
+2025-11,Gujarat,Vi,19.154917
+2025-11,Haryana,Airtel,7.491697
+2025-11,Haryana,BSNL,4.453936
+2025-11,Haryana,Jio,8.150243
+2025-11,Haryana,Reliance Com.,0.0
+2025-11,Haryana,Vi,6.188042
+2025-11,Himachal Pradesh,Airtel,3.60781
+2025-11,Himachal Pradesh,BSNL,1.77147
+2025-11,Himachal Pradesh,Jio,3.36377
+2025-11,Himachal Pradesh,Reliance Com.,0.0
+2025-11,Himachal Pradesh,Vi,0.383831
+2025-11,Jammu & Kashmir,Airtel,6.347246
+2025-11,Jammu & Kashmir,BSNL,0.863999
+2025-11,Jammu & Kashmir,Jio,5.234264
+2025-11,Jammu & Kashmir,Reliance Com.,0.0
+2025-11,Jammu & Kashmir,Vi,0.250037
+2025-11,Karnataka,Airtel,32.617737
+2025-11,Karnataka,BSNL,4.69366
+2025-11,Karnataka,Jio,25.076494
+2025-11,Karnataka,Reliance Com.,0.000376
+2025-11,Karnataka,Vi,7.38308
+2025-11,Kerala,Airtel,9.260175
+2025-11,Kerala,BSNL,8.958276
+2025-11,Kerala,Jio,10.980116
+2025-11,Kerala,Reliance Com.,3e-06
+2025-11,Kerala,Vi,12.744559
+2025-11,Kolkata,Airtel,5.26299
+2025-11,Kolkata,BSNL,1.425482
+2025-11,Kolkata,Jio,10.886695
+2025-11,Kolkata,Reliance Com.,0.0
+2025-11,Kolkata,Vi,4.681821
+2025-11,Madhya Pradesh,Airtel,16.925132
+2025-11,Madhya Pradesh,BSNL,5.141998
+2025-11,Madhya Pradesh,Jio,47.842472
+2025-11,Madhya Pradesh,Reliance Com.,0.0
+2025-11,Madhya Pradesh,Vi,12.880011
+2025-11,Maharashtra,Airtel,23.311773
+2025-11,Maharashtra,BSNL,5.338162
+2025-11,Maharashtra,Jio,43.2576
+2025-11,Maharashtra,Reliance Com.,0.0
+2025-11,Maharashtra,Vi,20.565441
+2025-11,Mumbai,Airtel,10.09979
+2025-11,Mumbai,BSNL,0.0
+2025-11,Mumbai,Jio,13.31011
+2025-11,Mumbai,MTNL,0.098027
+2025-11,Mumbai,Reliance Com.,8e-05
+2025-11,Mumbai,Vi,10.768783
+2025-11,North East,Airtel,6.477368
+2025-11,North East,BSNL,1.294812
+2025-11,North East,Jio,4.424098
+2025-11,North East,Reliance Com.,0.0
+2025-11,North East,Vi,0.609261
+2025-11,Odisha,Airtel,12.02024
+2025-11,Odisha,BSNL,5.532821
+2025-11,Odisha,Jio,17.093395
+2025-11,Odisha,Reliance Com.,0.0
+2025-11,Odisha,Vi,1.490368
+2025-11,Punjab,Airtel,12.691143
+2025-11,Punjab,BSNL,4.091509
+2025-11,Punjab,Jio,11.500972
+2025-11,Punjab,Reliance Com.,6e-06
+2025-11,Punjab,Vi,5.662904
+2025-11,Rajasthan,Airtel,23.412034
+2025-11,Rajasthan,BSNL,5.739076
+2025-11,Rajasthan,Jio,27.079384
+2025-11,Rajasthan,Reliance Com.,5.1e-05
+2025-11,Rajasthan,Vi,8.4863
+2025-11,Tamil Nadu,Airtel,31.13692
+2025-11,Tamil Nadu,BSNL,7.975145
+2025-11,Tamil Nadu,Jio,24.712402
+2025-11,Tamil Nadu,Reliance Com.,0.0
+2025-11,Tamil Nadu,Vi,14.293839
+2025-11,Uttar Pradesh (East),Airtel,36.115229
+2025-11,Uttar Pradesh (East),BSNL,8.449052
+2025-11,Uttar Pradesh (East),Jio,43.662554
+2025-11,Uttar Pradesh (East),Reliance Com.,0.0
+2025-11,Uttar Pradesh (East),Vi,15.729073
+2025-11,Uttar Pradesh (West),Airtel,19.147937
+2025-11,Uttar Pradesh (West),BSNL,5.222783
+2025-11,Uttar Pradesh (West),Jio,25.29278
+2025-11,Uttar Pradesh (West),Reliance Com.,0.0
+2025-11,Uttar Pradesh (West),Vi,13.119911
+2025-11,West Bengal,Airtel,18.669411
+2025-11,West Bengal,BSNL,2.650918
+2025-11,West Bengal,Jio,25.474732
+2025-11,West Bengal,Reliance Com.,4e-06
+2025-11,West Bengal,Vi,10.763269
+2025-12,Andhra Pradesh,Airtel,37.693735
+2025-12,Andhra Pradesh,BSNL,7.420443
+2025-12,Andhra Pradesh,Jio,31.894993
+2025-12,Andhra Pradesh,Reliance Com.,0.0
+2025-12,Andhra Pradesh,Vi,8.913709
+2025-12,Assam,Airtel,13.961808
+2025-12,Assam,BSNL,2.95185
+2025-12,Assam,Jio,9.86952
+2025-12,Assam,Reliance Com.,0.0
+2025-12,Assam,Vi,1.451538
+2025-12,Bihar,Airtel,47.410246
+2025-12,Bihar,BSNL,5.63185
+2025-12,Bihar,Jio,44.028753
+2025-12,Bihar,Reliance Com.,0.0
+2025-12,Bihar,Vi,7.43281
+2025-12,Delhi,Airtel,37.72794
+2025-12,Delhi,BSNL,0.0
+2025-12,Delhi,Jio,20.421442
+2025-12,Delhi,MTNL,0.137054
+2025-12,Delhi,Reliance Com.,2e-06
+2025-12,Delhi,Vi,16.558799
+2025-12,Gujarat,Airtel,15.157524
+2025-12,Gujarat,BSNL,3.297834
+2025-12,Gujarat,Jio,32.14603
+2025-12,Gujarat,Reliance Com.,1e-06
+2025-12,Gujarat,Vi,19.330749
+2025-12,Haryana,Airtel,7.738061
+2025-12,Haryana,BSNL,4.41551
+2025-12,Haryana,Jio,8.171541
+2025-12,Haryana,Reliance Com.,0.0
+2025-12,Haryana,Vi,6.188086
+2025-12,Himachal Pradesh,Airtel,3.620122
+2025-12,Himachal Pradesh,BSNL,1.766046
+2025-12,Himachal Pradesh,Jio,3.424016
+2025-12,Himachal Pradesh,Reliance Com.,0.0
+2025-12,Himachal Pradesh,Vi,0.384325
+2025-12,Jammu & Kashmir,Airtel,6.546994
+2025-12,Jammu & Kashmir,BSNL,0.855338
+2025-12,Jammu & Kashmir,Jio,5.31172
+2025-12,Jammu & Kashmir,Reliance Com.,0.0
+2025-12,Jammu & Kashmir,Vi,0.256631
+2025-12,Karnataka,Airtel,43.077802
+2025-12,Karnataka,BSNL,4.691369
+2025-12,Karnataka,Jio,26.138895
+2025-12,Karnataka,Reliance Com.,0.00018
+2025-12,Karnataka,Vi,7.356797
+2025-12,Kerala,Airtel,9.490134
+2025-12,Kerala,BSNL,8.943038
+2025-12,Kerala,Jio,11.027624
+2025-12,Kerala,Reliance Com.,3e-06
+2025-12,Kerala,Vi,12.738397
+2025-12,Kolkata,Airtel,6.015362
+2025-12,Kolkata,BSNL,1.421646
+2025-12,Kolkata,Jio,10.90784
+2025-12,Kolkata,Reliance Com.,0.0
+2025-12,Kolkata,Vi,4.629637
+2025-12,Madhya Pradesh,Airtel,17.958418
+2025-12,Madhya Pradesh,BSNL,5.118695
+2025-12,Madhya Pradesh,Jio,48.377631
+2025-12,Madhya Pradesh,Reliance Com.,0.0
+2025-12,Madhya Pradesh,Vi,12.743628
+2025-12,Maharashtra,Airtel,30.470911
+2025-12,Maharashtra,BSNL,5.309578
+2025-12,Maharashtra,Jio,43.753436
+2025-12,Maharashtra,Reliance Com.,0.0
+2025-12,Maharashtra,Vi,20.561987
+2025-12,Mumbai,Airtel,15.515681
+2025-12,Mumbai,BSNL,0.0
+2025-12,Mumbai,Jio,13.30607
+2025-12,Mumbai,MTNL,0.096241
+2025-12,Mumbai,Reliance Com.,5.4e-05
+2025-12,Mumbai,Vi,10.772169
+2025-12,North East,Airtel,6.614646
+2025-12,North East,BSNL,1.293623
+2025-12,North East,Jio,4.507283
+2025-12,North East,Reliance Com.,0.0
+2025-12,North East,Vi,0.604704
+2025-12,Odisha,Airtel,12.999819
+2025-12,Odisha,BSNL,5.518354
+2025-12,Odisha,Jio,17.254138
+2025-12,Odisha,Reliance Com.,0.0
+2025-12,Odisha,Vi,1.489987
+2025-12,Punjab,Airtel,13.861756
+2025-12,Punjab,BSNL,4.091509
+2025-12,Punjab,Jio,11.522666
+2025-12,Punjab,Reliance Com.,5e-06
+2025-12,Punjab,Vi,5.632742
+2025-12,Rajasthan,Airtel,25.146992
+2025-12,Rajasthan,BSNL,5.726617
+2025-12,Rajasthan,Jio,27.220012
+2025-12,Rajasthan,Reliance Com.,4.6e-05
+2025-12,Rajasthan,Vi,8.430864
+2025-12,Tamil Nadu,Airtel,32.537937
+2025-12,Tamil Nadu,BSNL,8.015763
+2025-12,Tamil Nadu,Jio,24.746958
+2025-12,Tamil Nadu,Reliance Com.,0.0
+2025-12,Tamil Nadu,Vi,14.252019
+2025-12,Uttar Pradesh (East),Airtel,39.706971
+2025-12,Uttar Pradesh (East),BSNL,8.434932
+2025-12,Uttar Pradesh (East),Jio,44.136781
+2025-12,Uttar Pradesh (East),Reliance Com.,0.0
+2025-12,Uttar Pradesh (East),Vi,15.697417
+2025-12,Uttar Pradesh (West),Airtel,21.435119
+2025-12,Uttar Pradesh (West),BSNL,5.210728
+2025-12,Uttar Pradesh (West),Jio,25.291625
+2025-12,Uttar Pradesh (West),Reliance Com.,0.0
+2025-12,Uttar Pradesh (West),Vi,12.794824
+2025-12,West Bengal,Airtel,18.697178
+2025-12,West Bengal,BSNL,2.641993
+2025-12,West Bengal,Jio,25.591262
+2025-12,West Bengal,Reliance Com.,4e-06
+2025-12,West Bengal,Vi,10.549487
+2026-01,Andhra Pradesh,Airtel,37.999714
+2026-01,Andhra Pradesh,BSNL,7.489371
+2026-01,Andhra Pradesh,Jio,32.030471
+2026-01,Andhra Pradesh,Reliance Com.,0.0
+2026-01,Andhra Pradesh,Vi,8.853196
+2026-01,Assam,Airtel,14.078593
+2026-01,Assam,BSNL,2.950889
+2026-01,Assam,Jio,9.874991
+2026-01,Assam,Vi,1.454471
+2026-01,Bihar,Airtel,48.205639
+2026-01,Bihar,BSNL,5.645447
+2026-01,Bihar,Jio,44.387157
+2026-01,Bihar,Reliance Com.,0.0
+2026-01,Bihar,Vi,7.360582
+2026-01,Delhi,Airtel,37.956746
+2026-01,Delhi,Jio,20.428587
+2026-01,Delhi,MTNL,0.135776
+2026-01,Delhi,Reliance Com.,2e-06
+2026-01,Delhi,Vi,16.511485
+2026-01,Gujarat,Airtel,15.339085
+2026-01,Gujarat,BSNL,3.298684
+2026-01,Gujarat,Jio,32.287641
+2026-01,Gujarat,Reliance Com.,1e-06
+2026-01,Gujarat,Vi,19.382645
+2026-01,Haryana,Airtel,7.771855
+2026-01,Haryana,BSNL,4.426395
+2026-01,Haryana,Jio,8.18678
+2026-01,Haryana,Reliance Com.,0.0
+2026-01,Haryana,Vi,6.195167
+2026-01,Himachal Pradesh,Airtel,3.632072
+2026-01,Himachal Pradesh,BSNL,1.779691
+2026-01,Himachal Pradesh,Jio,3.478257
+2026-01,Himachal Pradesh,Reliance Com.,0.0
+2026-01,Himachal Pradesh,Vi,0.386636
+2026-01,Jammu & Kashmir,Airtel,6.59008
+2026-01,Jammu & Kashmir,BSNL,0.856454
+2026-01,Jammu & Kashmir,Jio,5.401814
+2026-01,Jammu & Kashmir,Reliance Com.,0.0
+2026-01,Jammu & Kashmir,Vi,0.263476
+2026-01,Karnataka,Airtel,43.330426
+2026-01,Karnataka,BSNL,4.713937
+2026-01,Karnataka,Jio,26.108976
+2026-01,Karnataka,Reliance Com.,0.000156
+2026-01,Karnataka,Vi,7.547414
+2026-01,Kerala,Airtel,9.54388
+2026-01,Kerala,BSNL,8.97413
+2026-01,Kerala,Jio,11.058663
+2026-01,Kerala,Reliance Com.,4e-06
+2026-01,Kerala,Vi,12.743492
+2026-01,Kolkata,Airtel,5.983137
+2026-01,Kolkata,BSNL,1.428921
+2026-01,Kolkata,Jio,10.886507
+2026-01,Kolkata,Reliance Com.,0.0
+2026-01,Kolkata,Vi,4.598511
+2026-01,Madhya Pradesh,Airtel,18.082305
+2026-01,Madhya Pradesh,BSNL,5.131745
+2026-01,Madhya Pradesh,Jio,49.001026
+2026-01,Madhya Pradesh,Reliance Com.,0.0
+2026-01,Madhya Pradesh,Vi,12.656416
+2026-01,Maharashtra,Airtel,31.068546
+2026-01,Maharashtra,BSNL,5.321107
+2026-01,Maharashtra,Jio,44.114092
+2026-01,Maharashtra,Reliance Com.,0.0
+2026-01,Maharashtra,Vi,20.548489
+2026-01,Mumbai,Airtel,15.559577
+2026-01,Mumbai,Jio,13.289563
+2026-01,Mumbai,MTNL,0.090957
+2026-01,Mumbai,Reliance Com.,4.8e-05
+2026-01,Mumbai,Vi,10.806516
+2026-01,North East,Airtel,6.624053
+2026-01,North East,BSNL,1.305572
+2026-01,North East,Jio,4.501763
+2026-01,North East,Reliance Com.,0.0
+2026-01,North East,Vi,0.599975
+2026-01,Odisha,Airtel,13.107129
+2026-01,Odisha,BSNL,5.513183
+2026-01,Odisha,Jio,17.41144
+2026-01,Odisha,Reliance Com.,0.0
+2026-01,Odisha,Vi,1.486579
+2026-01,Punjab,Airtel,13.941637
+2026-01,Punjab,BSNL,4.112988
+2026-01,Punjab,Jio,11.562724
+2026-01,Punjab,Reliance Com.,5e-06
+2026-01,Punjab,Vi,5.59766
+2026-01,Rajasthan,Airtel,25.442403
+2026-01,Rajasthan,BSNL,5.743571
+2026-01,Rajasthan,Jio,27.336583
+2026-01,Rajasthan,Reliance Com.,3.9e-05
+2026-01,Rajasthan,Vi,8.411534
+2026-01,Tamil Nadu,Airtel,32.743838
+2026-01,Tamil Nadu,BSNL,7.97106
+2026-01,Tamil Nadu,Jio,24.857332
+2026-01,Tamil Nadu,Reliance Com.,0.0
+2026-01,Tamil Nadu,Vi,14.263749
+2026-01,Uttar Pradesh (East),Airtel,40.22214
+2026-01,Uttar Pradesh (East),BSNL,8.482147
+2026-01,Uttar Pradesh (East),Jio,44.213422
+2026-01,Uttar Pradesh (East),Reliance Com.,0.0
+2026-01,Uttar Pradesh (East),Vi,15.708507
+2026-01,Uttar Pradesh (West),Airtel,21.815161
+2026-01,Uttar Pradesh (West),BSNL,5.230318
+2026-01,Uttar Pradesh (West),Jio,25.383294
+2026-01,Uttar Pradesh (West),Reliance Com.,0.0
+2026-01,Uttar Pradesh (West),Vi,12.584348
+2026-01,West Bengal,Airtel,18.753034
+2026-01,West Bengal,BSNL,2.652592
+2026-01,West Bengal,Jio,25.686703
+2026-01,West Bengal,Reliance Com.,4e-06
+2026-01,West Bengal,Vi,10.399121
